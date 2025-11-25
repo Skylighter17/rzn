@@ -1,0 +1,17 @@
+code;name
+ophthalmology;Офтальмология
+histology;Гистология
+dentistry;Стоматология
+neurology;Неврология
+pulmonology;Пульмонология
+orthopedics;Ортропедия
+ssz;Сердечно-сосудистые заболевания
+skinNeoplasm;Новообразование кожи
+emkDataAnalysis;Анализ данных электронной медицинской карты
+ecgDiagnostics;ЭКГ-диагностика
+surgeryPlanning;Планирование операций
+covid19;COVID-19
+oncology;Онкология
+gynecology;Гинекология
+videoStreamAnalysis;Анализ видеопотока
+coloproctology;Колопроктология

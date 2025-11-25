@@ -1,0 +1,8 @@
+errorCode;errorName
+DataExchangeFailure;Нарушение обмена данными при получении входных данных
+IntendedUseMismatch;Несоответствие входных данных назначению медицинского изделия
+DataQualityIssues;Несоответствие качества или полноты входных данных техническим условиям медицинского изделия
+DataTransferError;Ошибки обработки и сохранения входных данных
+InternalDeviceFailure;Внутренний сбой работы медицинского изделия
+HighConcurrencyOverload;Сбой, вызванный высокой одновременной нагрузкой на медизделие
+ProcessingTransferResultError;Ошибки передачи результатов оценки
